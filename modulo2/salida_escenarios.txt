@@ -1,0 +1,59 @@
+
+>>>>>>>>>> ESCENARIO A: CLIENTE ESTÁNDAR CON CUPO <<<<<<<<<<
+
+====================================================
+BIENVENIDO A TECHFIX — SERVICIO TÉCNICO INFORMÁTICO
+Procesando solicitud de reserva para: Lucas Fernández
+Servicio solicitado: Diagnóstico y limpieza de PC/Notebook
+====================================================
+
+[ÉXITO] Reserva pre-autorizada. Cupos restantes para el día: 1
+[TARIFA ESTÁNDAR] No se registran descuentos aplicables.
+
+----------------------------------------------------
+RESUMEN DE FACTURACIÓN DE TURNO:
+- Cliente: Lucas Fernández 
+- Servicio: Diagnóstico y limpieza de PC/Notebook
+- Precio Base: $15.000,00
+- Descuento Aplicado: -$0,00
+- IVA (21%): +$3.150,00
+- TOTAL FINAL A PAGAR: $18.150,00
+----------------------------------------------------
+Recuerde traer su equipo con el cargador.
+
+
+>>>>>>>>>> ESCENARIO B: CLIENTE VIP CON DESCUENTO <<<<<<<<<<
+
+====================================================
+BIENVENIDO A TECHFIX — SERVICIO TÉCNICO INFORMÁTICO
+Procesando solicitud de reserva para: Camila Ríos
+Servicio solicitado: Formateo e instalación de Windows + programas
+====================================================
+
+[ÉXITO] Reserva pre-autorizada. Cupos restantes para el día: 4
+[BENEFICIO] Se aplicó un 20% de descuento por cliente VIP o cupón válido.
+
+----------------------------------------------------
+RESUMEN DE FACTURACIÓN DE TURNO:
+- Cliente: Camila Ríos (VIP)
+- Servicio: Formateo e instalación de Windows + programas
+- Precio Base: $25.000,00
+- Descuento Aplicado: -$5.000,00
+- IVA (21%): +$4.200,00
+- TOTAL FINAL A PAGAR: $24.200,00
+----------------------------------------------------
+Recuerde traer su equipo con el cargador.
+
+
+>>>>>>>>>> ESCENARIO C: SIN DISPONIBILIDAD <<<<<<<<<<
+
+====================================================
+BIENVENIDO A TECHFIX — SERVICIO TÉCNICO INFORMÁTICO
+Procesando solicitud de reserva para: Martín Gómez
+Servicio solicitado: Diagnóstico y limpieza de PC/Notebook
+====================================================
+
+[RECHAZADO] No es posible reservar. Cupos agotados o agenda cerrada.
+
+Proceso finalizado sin emisión de cobro.
+

@@ -1,0 +1,74 @@
+Algoritmo GestionReservaTurnoTechFix
+
+    // 1. Declaración e Inicialización de Variables
+    Definir nombreCliente, servicioSeleccionado, fechaTurno, horaTurno, codigoCupon Como Texto
+    Definir precioBase, descuento, precioFinal, cupoDisponible Como Numero
+    Definir esClienteVIP, turnoConfirmado Como Booleano
+
+    cupoDisponible <- 1 // Disponibilidad de ejemplo en la agenda del técnico
+    esClienteVIP <- Falso
+    turnoConfirmado <- Falso
+
+    // 2. Captura de Datos de Entrada
+    Escribir "=== TECHFIX - RESERVA DE TURNOS DE SERVICIO TÉCNICO ==="
+    Escribir "Ingrese su nombre y apellido:"
+    Leer nombreCliente
+
+    Escribir "Servicios disponibles:"
+    Escribir "1) Diagnóstico y limpieza de PC/Notebook - $15000"
+    Escribir "2) Formateo e instalación de Windows + programas - $25000"
+    Escribir "Ingrese el servicio deseado:"
+    Leer servicioSeleccionado
+
+    Escribir "Ingrese la fecha deseada (YYYY-MM-DD):"
+    Leer fechaTurno
+
+    Escribir "Ingrese la hora deseada (HH:MM):"
+    Leer horaTurno
+
+    Escribir "Ingrese código de cupón (o presione Enter para omitir):"
+    Leer codigoCupon
+
+    // 3. Validación de Disponibilidad en Agenda
+    Si cupoDisponible > 0 Entonces
+
+        Escribir "Verificando disponibilidad... ¡Cupo disponible!"
+
+        // Asignación del precio base según el servicio elegido
+        Si servicioSeleccionado == "Diagnóstico y limpieza de PC/Notebook" Entonces
+            precioBase <- 15000
+        Sino
+            precioBase <- 25000
+        FinSi
+
+        // 4. Evaluación de Descuento con Operadores Lógicos (O)
+        Si (codigoCupon == "PROMO20") O (esClienteVIP == Verdadero) Entonces
+            descuento <- precioBase * 0.20
+            Escribir "¡Se aplicó un 20% de descuento a tu reserva!"
+        Sino
+            descuento <- 0
+        FinSi
+
+        precioFinal <- precioBase - descuento
+        turnoConfirmado <- Verdadero
+
+        // 5. Confirmación y Registro de Salida
+        Escribir "Registrando reserva en la base de datos..."
+        Escribir "=========================================="
+        Escribir "Reserva Confirmada para ", nombreCliente, ". Total a pagar: $", precioFinal
+        Escribir "Servicio: ", servicioSeleccionado
+        Escribir "Fecha y Hora: ", fechaTurno, " a las ", horaTurno, " hs."
+        Escribir "Recuerde traer su equipo con el cargador."
+        Escribir "=========================================="
+
+    Sino
+
+        // Rechazo por falta de cupo
+        Escribir "=========================================="
+        Escribir "Horario no disponible. Seleccione otra fecha."
+        Escribir "No hay turnos para el ", fechaTurno, " a las ", horaTurno, " hs."
+        Escribir "=========================================="
+
+    FinSi
+
+FinAlgoritmo
